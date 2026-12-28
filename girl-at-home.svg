@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9D6C3"/>
+      <stop offset="1" stop-color="#CDAE96"/>
+    </linearGradient>
+    <linearGradient id="windowLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF2"/>
+      <stop offset="1" stop-color="#BFD1CA"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9B6AF"/>
+      <stop offset="1" stop-color="#A56F75"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#wall)"/>
+  <rect y="780" width="1024" height="244" fill="#9A745F"/>
+  <path d="M0 780H1024" stroke="#7C5C4B" stroke-width="10"/>
+
+  <!-- window -->
+  <rect x="82" y="92" width="330" height="430" rx="12" fill="#6F5A4C"/>
+  <rect x="98" y="108" width="298" height="398" rx="4" fill="url(#windowLight)"/>
+  <circle cx="334" cy="170" r="44" fill="#F6E7A7" opacity=".85"/>
+  <path d="M98 398C156 350 203 370 258 330C296 302 340 310 396 270V506H98Z" fill="#829A8D" opacity=".55"/>
+  <rect x="239" y="108" width="16" height="398" fill="#6F5A4C"/>
+  <rect x="98" y="300" width="298" height="16" fill="#6F5A4C"/>
+  <rect x="58" y="510" width="378" height="38" rx="8" fill="#6F5A4C"/>
+  <rect x="70" y="548" width="354" height="18" rx="9" fill="#A98A75"/>
+
+  <!-- curtains -->
+  <path d="M42 82H108V544H42C58 396 58 228 42 82Z" fill="#B86F72"/>
+  <path d="M386 82H454V544H386C402 390 402 226 386 82Z" fill="#B86F72"/>
+  <path d="M72 90C91 220 88 400 72 530M126 88C111 226 116 410 126 526M418 88C399 230 402 414 418 526" fill="none" stroke="#D59A98" stroke-width="8" opacity=".75"/>
+
+  <!-- sofa -->
+  <ellipse cx="724" cy="842" rx="270" ry="70" fill="#5F4639" opacity=".25" filter="url(#shadow)"/>
+  <rect x="500" y="575" width="445" height="238" rx="54" fill="#66756B"/>
+  <rect x="520" y="622" width="405" height="194" rx="46" fill="#7E9081"/>
+  <rect x="492" y="668" width="76" height="164" rx="34" fill="#59685F"/>
+  <rect x="878" y="668" width="76" height="164" rx="34" fill="#59685F"/>
+  <rect x="622" y="574" width="132" height="210" rx="54" fill="#6E7F71" transform="rotate(-2 688 679)"/>
+  <rect x="750" y="574" width="132" height="210" rx="54" fill="#718175" transform="rotate(3 816 679)"/>
+
+  <!-- coffee table -->
+  <ellipse cx="360" cy="872" rx="210" ry="56" fill="#5A4336" opacity=".28" filter="url(#shadow)"/>
+  <rect x="172" y="814" width="350" height="48" rx="24" fill="#704F3E"/>
+  <path d="M220 850L198 974M474 850L496 974" stroke="#704F3E" stroke-width="28" stroke-linecap="round"/>
+  <rect x="270" y="776" width="120" height="38" rx="8" fill="#F0D9B7"/>
+  <rect x="290" y="792" width="86" height="8" rx="4" fill="#B88970"/>
+  <circle cx="255" cy="820" r="28" fill="#DDE2C9"/>
+  <path d="M255 792V748M255 758C238 748 228 734 230 719C248 720 259 735 255 758ZM255 758C273 747 282 732 278 716C260 720 253 736 255 758Z" fill="#6D8066"/>
+
+  <!-- woman -->
+  <!-- back hair -->
+  <path d="M566 314C508 340 482 414 493 520C502 602 541 641 610 651C586 578 604 504 650 430C677 387 659 326 616 298Z" fill="#3C2A24"/>
+  <!-- body -->
+  <path d="M520 656C531 613 558 584 600 568C640 553 681 568 704 604C728 644 734 720 718 812H504C496 758 500 702 520 656Z" fill="url(#dress)"/>
+  <!-- arms -->
+  <path d="M548 617C510 650 491 706 470 754C456 786 470 808 493 811C514 814 529 796 537 774L571 672Z" fill="#D8AE91"/>
+  <path d="M685 616C720 650 744 697 770 745C786 776 772 800 748 804C726 808 710 793 702 771L663 675Z" fill="#D8AE91"/>
+  <!-- neck -->
+  <rect x="592" y="502" width="76" height="96" rx="35" fill="#DBAF93"/>
+  <!-- face -->
+  <ellipse cx="629" cy="431" rx="118" ry="139" fill="#E1B69C"/>
+  <!-- ears -->
+  <ellipse cx="512" cy="445" rx="18" ry="27" fill="#D5A98D"/>
+  <ellipse cx="746" cy="445" rx="18" ry="27" fill="#D5A98D"/>
+  <!-- hair -->
+  <path d="M511 432C510 338 556 276 635 274C711 272 754 326 749 414C730 374 710 341 679 321C624 349 572 361 516 354Z" fill="#493128"/>
+  <path d="M515 349C540 301 581 286 635 274C592 321 579 370 575 429C541 421 520 391 515 349Z" fill="#33231F"/>
+  <path d="M682 321C721 335 742 367 749 414C733 403 717 395 699 389C701 365 697 342 682 321Z" fill="#33231F"/>
+  <!-- face features -->
+  <path d="M552 430C564 421 578 421 590 430M666 430C678 421 692 421 704 430" fill="none" stroke="#4A352E" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="572" cy="445" rx="7" ry="10" fill="#4A352E"/>
+  <ellipse cx="686" cy="445" rx="7" ry="10" fill="#4A352E"/>
+  <path d="M627 447C620 469 618 481 630 485" fill="none" stroke="#B77F70" stroke-width="5" stroke-linecap="round"/>
+  <path d="M591 520C616 542 647 542 674 516C646 508 620 508 591 520Z" fill="#A85F62"/>
+  <path d="M603 522C624 528 645 528 662 521C644 539 620 539 603 522Z" fill="#C7797C"/>
+  <!-- clothing details -->
+  <path d="M600 568C617 590 644 590 664 568" fill="none" stroke="#E1C2BC" stroke-width="12"/>
+  <rect x="576" y="705" width="12" height="54" rx="6" fill="#8B5960" opacity=".65"/>
+  <rect x="664" y="705" width="12" height="54" rx="6" fill="#8B5960" opacity=".65"/>
+
+  <!-- mug and hands -->
+  <path d="M474 754C485 744 509 746 521 760" fill="none" stroke="#D8AE91" stroke-width="18" stroke-linecap="round"/>
+  <path d="M770 745C758 735 738 738 728 751" fill="none" stroke="#D8AE91" stroke-width="18" stroke-linecap="round"/>
+  <g transform="rotate(-4 628 784)">
+    <rect x="595" y="750" width="70" height="76" rx="14" fill="#E8DFC9"/>
+    <path d="M665 768C698 768 698 810 665 810" fill="none" stroke="#E8DFC9" stroke-width="12"/>
+    <rect x="604" y="750" width="52" height="10" rx="5" fill="#A97A64"/>
+  </g>
+
+  <!-- foreground plant -->
+  <path d="M936 890V700M936 782C908 760 895 732 903 704M936 820C964 800 976 772 972 744M936 746C910 728 900 710 904 687" fill="none" stroke="#52664F" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="898" cy="702" rx="44" ry="18" fill="#718269" transform="rotate(-35 898 702)"/>
+  <ellipse cx="975" cy="746" rx="44" ry="18" fill="#718269" transform="rotate(35 975 746)"/>
+  <ellipse cx="903" cy="688" rx="38" ry="16" fill="#7E9174" transform="rotate(-42 903 688)"/>
+  <rect x="876" y="878" width="120" height="108" rx="24" fill="#8B5D49"/>
+
+  <!-- books and decor -->
+  <rect x="75" y="674" width="150" height="22" rx="6" fill="#7B5A4D"/>
+  <rect x="85" y="652" width="130" height="22" rx="6" fill="#B79A7D"/>
+  <rect x="92" y="630" width="116" height="22" rx="6" fill="#7D9A91"/>
+  <rect x="82" y="696" width="40" height="84" fill="#5E4B42"/>
+  <rect x="122" y="696" width="100" height="84" fill="#AD9578"/>
+
+  <!-- warm light -->
+  <ellipse cx="308" cy="610" rx="300" ry="410" fill="#FFF4D6" opacity=".06"/>
+</svg>
